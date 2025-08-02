@@ -24,6 +24,6 @@ Requisitos
 
 Instrucciones de uso:
 
-1. Ingresar el lado de un triangulo, este valor debe de ser mayor a cero.
-2. Realizar el paso uno para cada uno de los 3 lados de un triangulo.
+1. Ingresar el lado de un triangulo, este valor debe de ser un numero entero mayor a cero.
+2. Realizar el paso uno para cada uno de los 3 lados de un triangulo (Los valores deben de ser de un triangulo valido).
 3. Obtendra el tipo de trinagulo.
